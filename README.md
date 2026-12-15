@@ -1,4 +1,4 @@
-# RESEARCH.md — State of the project and complete reverse-engineering record
+# State of the project and complete reverse-engineering record
 
 Last updated: 2026-12-14
 Status: **null-client path exhausted; server-side rejection confirmed; launcher reimplementation identified as next step.**
